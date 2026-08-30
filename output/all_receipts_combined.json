@@ -1,0 +1,196 @@
+[
+  {
+    "file": "receipt_01.png",
+    "status": "ok",
+    "store_name": {
+      "value": "GREEN LEAF GROCERY",
+      "confidence": 0.918,
+      "low_confidence": false
+    },
+    "date": {
+      "value": "12/63/2626",
+      "confidence": 0.878,
+      "low_confidence": false
+    },
+    "items": [
+      {
+        "name": "Whole Wheat Bread",
+        "price": "3.49",
+        "confidence": 0.886,
+        "low_confidence": false
+      },
+      {
+        "name": "Organic Milk IL",
+        "price": "2.99",
+        "confidence": 0.862,
+        "low_confidence": false
+      },
+      {
+        "name": "Bananas 1kg",
+        "price": "1.20",
+        "confidence": 0.861,
+        "low_confidence": false
+      },
+      {
+        "name": "Eggs 12pk",
+        "price": "4.16",
+        "confidence": 0.88,
+        "low_confidence": false
+      }
+    ],
+    "total_amount": {
+      "value": "12.63",
+      "confidence": 0.898,
+      "low_confidence": false
+    },
+    "ocr_mean_confidence": 0.876,
+    "image_quality_score": 1.0,
+    "skew_angle_corrected": 1.301952600479126,
+    "warnings": []
+  },
+  {
+    "file": "receipt_02.png",
+    "status": "ok",
+    "store_name": {
+      "value": "URBAN COFFEE CO.",
+      "confidence": 0.922,
+      "low_confidence": false
+    },
+    "date": {
+      "value": "15-03-2026",
+      "confidence": 0.882,
+      "low_confidence": false
+    },
+    "items": [
+      {
+        "name": "Cappuccino",
+        "price": "4.50",
+        "confidence": 0.849,
+        "low_confidence": false
+      },
+      {
+        "name": "Blueberry Muffin",
+        "price": "3.25",
+        "confidence": 0.89,
+        "low_confidence": false
+      },
+      {
+        "name": "Espresso Shot",
+        "price": "2.00",
+        "confidence": 0.886,
+        "low_confidence": false
+      }
+    ],
+    "total_amount": {
+      "value": "10.37",
+      "confidence": 0.902,
+      "low_confidence": false
+    },
+    "ocr_mean_confidence": 0.883,
+    "image_quality_score": 1.0,
+    "skew_angle_corrected": -1.558685302734375,
+    "warnings": []
+  },
+  {
+    "file": "receipt_03.png",
+    "status": "ok",
+    "store_name": {
+      "value": "CITY HARDWARE STORE",
+      "confidence": 0.953,
+      "low_confidence": false
+    },
+    "date": {
+      "value": "2026/03/18",
+      "confidence": 0.913,
+      "low_confidence": false
+    },
+    "items": [
+      {
+        "name": "Hammer",
+        "price": "2.99",
+        "confidence": 0.921,
+        "low_confidence": false
+      },
+      {
+        "name": "Nails Box",
+        "price": "5.49",
+        "confidence": 0.922,
+        "low_confidence": false
+      },
+      {
+        "name": "Duct Tape",
+        "price": "4.25",
+        "confidence": 0.92,
+        "low_confidence": false
+      },
+      {
+        "name": "Paint Brush Set",
+        "price": "8.75",
+        "confidence": 0.924,
+        "low_confidence": false
+      }
+    ],
+    "total_amount": {
+      "value": "33.58",
+      "confidence": 0.933,
+      "low_confidence": false
+    },
+    "ocr_mean_confidence": 0.946,
+    "image_quality_score": 1.0,
+    "skew_angle_corrected": -0.323699951171875,
+    "warnings": [
+      "Sum of item prices (21.48) does not match extracted total (33.58)."
+    ]
+  },
+  {
+    "file": "receipt_04.png",
+    "status": "ok",
+    "store_name": {
+      "value": "QUICKMART EXPRESS",
+      "confidence": 0.913,
+      "low_confidence": false
+    },
+    "date": {
+      "value": "22 Mar 2026",
+      "confidence": 0.873,
+      "low_confidence": false
+    },
+    "items": [
+      {
+        "name": "Chips Large",
+        "price": "2.75",
+        "confidence": 0.881,
+        "low_confidence": false
+      },
+      {
+        "name": "Seda S00mt",
+        "price": "1.50",
+        "confidence": 0.831,
+        "low_confidence": false
+      },
+      {
+        "name": "Chocolate Bar",
+        "price": "1.99",
+        "confidence": 0.877,
+        "low_confidence": false
+      },
+      {
+        "name": "Subtetal",
+        "price": "6.24",
+        "confidence": 0.869,
+        "low_confidence": false
+      }
+    ],
+    "total_amount": {
+      "value": "6.68",
+      "confidence": 0.893,
+      "low_confidence": false
+    },
+    "ocr_mean_confidence": 0.867,
+    "image_quality_score": 1.0,
+    "skew_angle_corrected": 3.527468204498291,
+    "warnings": [
+      "Sum of item prices (12.48) does not match extracted total (6.68)."
+    ]
+  }
+]
